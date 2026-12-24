@@ -229,6 +229,18 @@ h3,h4,h5,h6 {
     object-fit: contain;
 }
 
+/* MODIFICATION CARD/ARTICLE */
+
+/* Taille des H2 dans les cartes */
+.article-link--card h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.article-link--shortcode h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
 
 
 
