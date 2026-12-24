@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Groupes De Travail on COPAAH</title>
+    <link>http://localhost:1313/tags/groupes-de-travail/</link>
+    <description>Recent content in Groupes De Travail on COPAAH</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>fr</language>
+    <managingEditor>secretariat@copaah.fr (COPAAH)</managingEditor>
+    <webMaster>secretariat@copaah.fr (COPAAH)</webMaster>
+    <copyright>Copyright © 2026 COPAAH - Webdesign: AMoscaBianca. Tous droits réservés.</copyright>
+    <atom:link href="http://localhost:1313/tags/groupes-de-travail/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Synthèse groupe de travail HDJA</title>
+      <link>http://localhost:1313/docs/gt_hdja/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>secretariat@copaah.fr (COPAAH)</author>
+      <guid>http://localhost:1313/docs/gt_hdja/</guid>
+      <description>&lt;hr&gt;&#xA;&lt;div class=&#34;lead text-neutral-500 dark:text-neutral-400 !mb-9 text-xl&#34;&gt;&#xA;  Lorem Ipsum&amp;hellip;&#xA;&lt;/div&gt;&#xA;&#xA;&lt;hr&gt;&#xA;&lt;br&gt;&#xA;&#xA;&lt;h2 class=&#34;relative group&#34;&gt;Groupe de travail HDJ-A&#xA;    &lt;div id=&#34;groupe-de-travail-hdj-a&#34; class=&#34;anchor&#34;&gt;&lt;/div&gt;&#xA;    &#xA;    &lt;span&#xA;        class=&#34;absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none&#34;&gt;&#xA;        &lt;a class=&#34;text-primary-300 dark:text-neutral-700 !no-underline&#34; href=&#34;#groupe-de-travail-hdj-a&#34; aria-label=&#34;Ancre&#34;&gt;#&lt;/a&gt;&#xA;    &lt;/span&gt;&#xA;    &#xA;&lt;/h2&gt;&#xA;&#xA;&lt;h3 class=&#34;relative group&#34;&gt;1- HDJ-A en MCO&#xA;    &lt;div id=&#34;1--hdj-a-en-mco&#34; class=&#34;anchor&#34;&gt;&lt;/div&gt;&#xA;    &#xA;    &lt;span&#xA;        class=&#34;absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none&#34;&gt;&#xA;        &lt;a class=&#34;text-primary-300 dark:text-neutral-700 !no-underline&#34; href=&#34;#1--hdj-a-en-mco&#34; aria-label=&#34;Ancre&#34;&gt;#&lt;/a&gt;&#xA;    &lt;/span&gt;&#xA;    &#xA;&lt;/h3&gt;&#xA;&lt;p&gt;Le référentiel d’organisation des soins de l’HDJ-A présenté dans l’annexe 4 de la circulaire DHOS du 26 septembre 2006 relative à la filière hospitalière de soins en addictologie a servi de base au groupe de travail du COPAAH, François Paille ayant été missionné par la DGOS (Dr Anglade) dès la fin du 2&lt;sup&gt;ème&lt;/sup&gt; trimestre 2010 afin d’élaborer une proposition de référentiel de prise en charge des patients en HDJ-A et le 14 janvier 2011, le CA du COPAAH a donc décidé de la création d’un groupe sur l’hospitalisation de jour en addictologie&lt;/p&gt;</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/docs/gt_hdja/featured.png" />
+    </item>
+    
+    <item>
+      <title>Synthèse groupe de travail SSR / SMR-A</title>
+      <link>http://localhost:1313/docs/gt_ssr_smra/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>secretariat@copaah.fr (COPAAH)</author>
+      <guid>http://localhost:1313/docs/gt_ssr_smra/</guid>
+      <description>&lt;hr&gt;&#xA;&lt;div class=&#34;lead text-neutral-500 dark:text-neutral-400 !mb-9 text-xl&#34;&gt;&#xA;  Lorem Ipsum&amp;hellip;.&#xA;&lt;/div&gt;&#xA;&#xA;&lt;hr&gt;&#xA;&lt;br&gt;&#xA;&#xA;&lt;h2 class=&#34;relative group&#34;&gt;Groupe de travail SSR/SMR-A&#xA;    &lt;div id=&#34;groupe-de-travail-ssrsmr-a&#34; class=&#34;anchor&#34;&gt;&lt;/div&gt;&#xA;    &#xA;    &lt;span&#xA;        class=&#34;absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none&#34;&gt;&#xA;        &lt;a class=&#34;text-primary-300 dark:text-neutral-700 !no-underline&#34; href=&#34;#groupe-de-travail-ssrsmr-a&#34; aria-label=&#34;Ancre&#34;&gt;#&lt;/a&gt;&#xA;    &lt;/span&gt;&#xA;    &#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Issu de la CIRCULAIRE N°DHOS/O1/2008/305 du 03 octobre 2008 relative aux décrets n° 2008-377 du 17 avril 2009 réglementant l&amp;rsquo;activité de soins de suite et de réadaptation le champ des soins de suite et de réadaptation (SSR devenu aujourd’hui SMR) représente un secteur stratégique de l’offre de soins en raison de sa position, entre soins de courte durée et retour à domicile, unités de soins de longue durée (USLD) ou secteur médico-social, qui lui confère une mission clé : la participation à l’animation des filières de prise en charge.&lt;/p&gt;</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/docs/gt_ssr_smra/featured.png" />
+    </item>
+    
+  </channel>
+</rss>

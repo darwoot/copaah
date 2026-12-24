@@ -8,56 +8,59 @@ description: "Découvrez le programme et la rétrospective de la Journée du COP
 tags: ["journées","nationales"]
 #series: ["Documentation"]
 #series_order: 11
+ressourcefolderurl: "https://drive.google.com/drive/folders/1KxYM_DzLDCD363OFUqqRIFu7uqPY8_V5"
 ---
 
-# 11ème Journée Nationale du COPAAH 2022 : Parcours de soins addictologiques : Cas complexes et coordination des soins
+# 11ème Journée Nationale du COPAAH 2022 : Parcours de soins addictologiques - Cas complexes et coordination des soins
 **Lieu et date :**
 - Hôpital Paul Brousse (Villejuif).
 - Vendredi 18 novembre 2022
 
 {{< lead >}}
-La Journée Nationale du COPAAH 2022 a mis l’accent sur la **prise en charge des cas complexes en addictologie**, en soulignant l’importance de la **coordination entre les acteurs sanitaires, médico-sociaux et sociaux**. L’objectif était d’améliorer la fluidité des parcours de soins pour les patients présentant des situations cliniques instables, multifactorielles et nécessitant une approche pluridisciplinaire.
+Cette journée a mis l’accent sur la **prise en charge des cas complexes en addictologie**, en soulignant l’importance de la **coordination entre les acteurs sanitaires, médico-sociaux et sociaux**. L’objectif était d’améliorer la fluidité des parcours de soins pour les patients présentant des situations cliniques instables, multifactorielles et nécessitant une approche pluridisciplinaire.
 {{< /lead >}}
 
 ## Points forts des interventions
 
 ### 1. Cas complexes : définitions et enjeux
 
-**Pr Mélina Fatseas** (Bordeaux) a défini les **cas complexes** comme des situations cliniques caractérisées par :
+**Mélina Fatseas** (Bordeaux) a défini les **cas complexes** comme des situations cliniques caractérisées par :
   - Une **intrication de problématiques multiples** (psychiatriques, somatiques, sociales, judiciaires).
   - Une **évolution imprévisible** et des parcours de soins aléatoires.
   - La nécessité d’une **évaluation globale** et d’une **coordination renforcée** entre les professionnels.
 
-Les outils d’évaluation, comme l’**Addiction Severity Index**, permettent d’appréhender la sévérité et la multidimensionalité des troubles.
+Il importe d’évaluer la sévérité et la multidimensionnalité des troubles, y compris avec des outils comme l’**Addiction Severity Index**.
 
 ### 2. Clinique de la complexité : études de cas
 
-**Dr Vanghélis Anastassiou** (Sèvres) a présenté un **cas clinique** illustrant la transmission transgénérationnelle de la souffrance et des troubles psychiatriques, avec des enjeux sociaux, familiaux et judiciaires majeurs.
+**Vanghélis Anastassiou** (Sèvres) a présenté un **cas clinique** illustrant la transmission transgénérationnelle de la souffrance et des troubles psychiatriques, avec des enjeux sociaux, familiaux et judiciaires majeurs, argumentant ainsi la question de la complexité.
 
-**Dr Sonia Arfaoui, Dr Julien Azuar et Dr Franck Qestel** (Paris) ont analysé un cas de **troubles cognitifs multifactoriels chez un patient alcoolo-dépendant**, mettant en lumière la nécessité d’une **évaluation neuropsychologique approfondie** et d’une **prise en charge adaptée** (SMR-A à expertise neurocognitive, coordination avec les structures d’aval, médico-sociales, sociales etc).
+
+**Sonia Arfaoui, Julien Azuar et Franck Questel** (Paris) ont analysé un cas de **troubles cognitifs multifactoriels chez un patient alcoolo-dépendant**, mettant en lumière la nécessité:
+- d’une **évaluation neuropsychologique approfondie** 
+- et d’une **prise en charge adaptée** (SMR-A à expertise neurocognitive, coordination avec les structures d’aval, médico-sociales, sociales etc).
 
 ### 3. Rôle du secteur médico-social
 
-**Dr Patrick Daimé et Dr Jacqueline Kerjean** (Addictions France) ont souligné l’importance du **secteur médico-social** dans la prise en charge des cas complexes :
+**Patrick Daimé et Dr Jacqueline Kerjean** (Addictions France) ont souligné l’importance du **secteur médico-social** dans la prise en charge des cas complexes :
 
 - **Accompagnement dans la durée** et **proximité** avec les patients.
 - **Coordination avec les acteurs sanitaires** pour éviter les ruptures de parcours.
 - **Dispositifs d’Appui à la Coordination (DAC)** comme leviers pour une meilleure articulation des soins.
 
-### 4. Réforme des autorisations SMR et HDJA
+### 4. Ateliers pratiques
 
-**Géraldine Austruy et Michel Morin** ont présenté les **évolutions réglementaires** concernant les **Soins Médicaux et de Réadaptation (SMR)** et les **Hospitalisations de Jour (HDJ-A) en addictologie** :
+Trois ateliers ont permis d’approfondir des thématiques clés.
+
+1. **Géraldine Austruy et Michel Morin** ont présenté les **évolutions réglementaires** concernant les **Soins Médicaux et de Réadaptation (SMR)** et les **Hospitalisations de Jour (HDJ-A) en addictologie** :
 
 - **Obligation de proposer des prises en charge en HDJ** et en hospitalisation complète.
 - **Reconnaissance des activités d’expertise** (troubles cognitifs sévères, pathologies duelles).
 - **Financement et cahiers des charges** pour les centres experts, avec une mise en œuvre progressive à partir de 2023.
 
-### 5. Ateliers pratiques
+2. **Gonzague De Larocque-Latour et Romain Gomet** ont persévéré dans l’importance du rôle des HDJ-A dans le parcours de soins en raison des importantes possibilités de personnalisation qu’ils offrent dans les programmes de soins et la diversité des actions qu’ils proposent dans la prise en charge des patients.
 
-Trois ateliers ont permis d’approfondir des thématiques clés :
-- **Atelier 1** : **SMRA et parcours de soins** (Géraldine Austruy, Michel Morin, Sylvie Wackenheim).
-- **Atelier 2** : **HDJA et parcours de soins** (Dr Gonzague De Larocque-Latour, Dr Romain Gomet).
-- **Atelier 3** : **Consultations complexes et coordination des soins** (Dr Françoise Albertini, Dr Michaël Bazin, Dr Camille Rougerie-Baila).
+3. **Françoise Albertini, Michaël Bazin, Camille Rougerie-Baila** ont soulevé les difficultés sous-tendant la mise en place des consultations cas complexes nécessitant règles de communication, régularité, partage, éthique professionnelle, confiance, relations collaboratives et...moyens temporels et humains
 
 ---
 
@@ -70,11 +73,11 @@ Trois ateliers ont permis d’approfondir des thématiques clés :
 
 ---
 
-## Perspectives
+## Pour aller plus loin
 
-- **Développement des outils d’évaluation** pour mieux appréhender la complexité des situations.
-- **Renforcement des liens entre les secteurs** (sanitaire, médico-social, social) pour une prise en charge globale et coordonnée.
-- **Formation des professionnels** à la gestion des cas complexes et à l’utilisation des dispositifs de coordination.
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
 
 ---
 
@@ -85,4 +88,4 @@ La 11ème Journée Nationale du COPAAH 2022 a mis en lumière les **défis posé
 
 ## Question ouverte
 
-Comment les professionnels de santé et les institutions peuvent-ils renforcer leur collaboration pour mieux répondre aux besoins des patients présentant des situations cliniques complexes en addictologie ?
+*Comment les professionnels de santé et les institutions peuvent-ils renforcer leur collaboration pour mieux répondre aux besoins des patients présentant des situations cliniques complexes en addictologie ?*

@@ -8,13 +8,15 @@ cascade:
   invertPagination: true
 ---
 
+---
 
 {{< lead >}}
 Vous souhaitez nous contacter ? Envoyez-nous un message à l'aide du formulaire ci-joint. Nous vous répondrons dans les plus brefs délais.
 {{< /lead >}}
 
+---
 
-## Formulaire de contact
+## **Formulaire de contact**
 
 <!-- @format -->
 
@@ -119,24 +121,22 @@ Vous souhaitez nous contacter ? Envoyez-nous un message à l'aide du formulaire 
 </section>
  -->
 
-## Coordonnées du COPAAH
+---
 
- - Email:
-   * secretariat@copaah.fr (sujets administratifs)
-   * tresorerie@copaah.fr (sujets comptables / financiers) 
+## **Coordonnées du COPAAH**
 
- - Téléphone de contact: 
-   * Dr Françoise ALBERTINI
-     Secrétaire du COPAAH
-     +33 6 30 90 65 65
+ - Email: contact@copaah.fr
+ - Téléphone: Dr Françoise ALBERTINI / Secrétaire du COPAAH / +33 6 30 90 65 65
 
-## Siège Social
+
+
+<!-- ## Siège Social
 
  - Professeur Mélina FATSEAS
    Pôle Addictologie - Bâtiment USN
    Hôpital Haut Lévêque - CHU de Bordeaux
    Avenue de Magellan
-   33604 Pessac
+   33604 Pessac -->
 
 
 
@@ -149,6 +149,3 @@ Victa caducifer, malo vulnere contra dicere aurato, ludit regale, voca! Retorsit
 
 Victa caducifer, malo vulnere contra dicere aurato, ludit regale, voca! Retorsit colit est profanae esse virescere furit nec; iaculi matertera et visa est, viribus. Divesque creatis, tecta novat collumque vulnus est, parvas. Faces illo pepulere tempus adest. Tendit flamma, ab opes virum sustinet, sidus sequendo urbis.  
 -->
-
-
----

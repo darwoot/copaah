@@ -62,6 +62,16 @@
     </item>
     
     <item>
+      <title>Ateliers</title>
+      <link>http://localhost:1313/tags/ateliers/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>secretariat@copaah.fr (COPAAH)</author>
+      <guid>http://localhost:1313/tags/ateliers/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
       <title>Avancé</title>
       <link>http://localhost:1313/tags/advanced/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -77,6 +87,16 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>secretariat@copaah.fr (COPAAH)</author>
       <guid>http://localhost:1313/tags/exemple/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Groupes De Travail</title>
+      <link>http://localhost:1313/tags/groupes-de-travail/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>secretariat@copaah.fr (COPAAH)</author>
+      <guid>http://localhost:1313/tags/groupes-de-travail/</guid>
       <description></description>
       
     </item>
@@ -127,6 +147,16 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>secretariat@copaah.fr (COPAAH)</author>
       <guid>http://localhost:1313/tags/utilisateurs/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Wébinaires</title>
+      <link>http://localhost:1313/tags/w%C3%A9binaires/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>secretariat@copaah.fr (COPAAH)</author>
+      <guid>http://localhost:1313/tags/w%C3%A9binaires/</guid>
       <description></description>
       
     </item>

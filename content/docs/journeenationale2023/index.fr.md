@@ -8,18 +8,17 @@ description: "Découvrez le programme et la rétrospective de la Journée du COP
 tags: ["journées","nationales"]
 #series: ["Documentation"]
 #series_order: 10
+ressourcefolderurl: "https://drive.google.com/drive/folders/1ZcuhzxqugIotmUCwssAlj16vMKOKxZLv"
 ---
 
-# 12ème Journée Nationale du COPAAH 2023 : Parcours de soins addictologiques et coordination des acteurs
+# 12ème Journée Nationale du COPAAH 2023 : Parcours de soins addictologiques et offre de soins hospitalière - Gros plan sur les travaux récents du COPAAH
 
 ## **Lieu et date**
-Ministère de la Santé, Amphithéâtre Laroque (Paris).
-Vendredi 24 novembre 2023
+- Ministère de la Santé, Amphithéâtre Laroque (Paris).
+- Vendredi 24 novembre 2023
 
 {{< lead >}}
-**Parcours de soins addictologiques et offre de soins hospitalière : Gros plan sur les travaux récents du COPAAH**
-
-La 12ème Journée Nationale du COPAAH a mis en lumière les **enjeux de la coordination des soins** pour les patients souffrant de troubles addictifs, en particulier ceux présentant des **situations complexes** (pathologies duelles, troubles cognitifs liés à l’alcool, etc.). L’accent a été mis sur l’articulation entre les acteurs sanitaires, médico-sociaux et sociaux, ainsi que sur les **réformes récentes** et les **bonnes pratiques** en matière de prise en charge.
+Cette journée a mis en lumière les **enjeux de la coordination des soins** pour les patients souffrant de troubles addictifs, en particulier ceux présentant des **situations complexes** (pathologies duelles, troubles cognitifs liés à l’alcool, etc.). L’accent a été mis sur l’articulation entre les acteurs sanitaires, médico-sociaux et sociaux, ainsi que sur les **réformes récentes** et les **bonnes pratiques** en matière de prise en charge.
 {{< /lead >}}
 
 ---
@@ -36,29 +35,30 @@ La 12ème Journée Nationale du COPAAH a mis en lumière les **enjeux de la coor
 
 ### 2. Troubles cognitifs liés à l’alcool (TCLA) : Où et comment les soigne-t-on ?
 
-**Dr Frank Qestel** a présenté une **enquête du groupe de travail TCLA (COPAAH-SFA)** :
+**Frank Questel** a présenté une **enquête du groupe de travail TCLA (COPAAH-SFA)** :
 - **60 000 patients** concernés en France, avec une **répartition géographique inégale** (concentration dans le Nord).
-- **24 structures SMR** et **11 HDJ** dédiées aux TCLA, ainsi que **5 structures résidentielles** (MAS, FAM, habitats inclusifs).
+- **24 structures SMR-A** et **11 HDJ-A** dédiées aux TCLA, ainsi que **5 structures résidentielles** (MAS, FAM, habitats inclusifs), ce qui est insuffisant
 - **Nouvelles classifications** des TCLA, avec une **approche pluridisciplinaire** (neuropsychologues, psychiatres, somaticiens).
 - **Filière de soin Resalcog** (Paris Nord) : Parcours structuré incluant **évaluation neuropsychologique**, **remédiation cognitive**, et **réhabilitation psychosociale**.
 
 ### 3. HDJA en MCO et SMR : Programmes thérapeutiques
 
-**Dr Romain Gomet, Dr Gonzague De Larocque-Latour, et Dr Nicolas Thiercelin** ont détaillé les **programmes types** des HDJA :
-- **Programmes d’évaluation et d’orientation**, de **sevrage ou substitution ambulatoire**, d’**aide au changement**, et de **consolidation du changement**.
-- **Exemples de plannings** personnalisés, combinant **consultations médicales**, **thérapies motivationnelles**, **activité physique adaptée**, et **synthèses pluridisciplinaires**.
-- **Hétérogénéité des prises en charge** selon les régions et les structures (MCO, SMR, psychiatrie).
+**Romain Gomet, Gonzague De Larocque-Latour, et Nicolas Thiercelin** ont détaillé les **programmes types** des HDJ-A :
+- **Programmes d’évaluation** et d’orientation, de sevrage ou substitution ambulatoire, d’aide au changement, et de consolidation du changement.
+- Exemples de **plannings personnalisés**, combinant consultations médicales, thérapies motivationnelles, activité physique adaptée, et synthèses pluridisciplinaires.
+- **Hétérogénéité des prises en charge addictologiques** selon les régions et les structures (MCO, SMR, psychiatrie).
 
 ### 4. Cas complexes et coordination des soins
 
-**Pr Mélina Fatseas** a animé un atelier sur les **consultations complexes**, soulignant :
+**Mélina Fatseas** a animé un atelier sur les **consultations complexes**, soulignant :
 - La nécessité d’une **évaluation globale** (somatique, psychiatrique, sociale).
 - L’importance des **réunions pluridisciplinaires**
-- **Exemple clinique** : Une patiente en situation de **grossesse non désirée**, avec des **troubles psychiatriques** (TBP vs Borderline), des **addictions multiples**, et un **isolement social**, illustrant la **complexité des parcours** et la nécessité d’une **coordination renforcée**.
+
+**Camille Rougerie-Baïla** a proposé et mis en discussion un **exemple clinique** : une patiente en situation de **grossesse non désirée**, avec des **troubles psychiatriques** (TBP vs Borderline), des **addictions multiples**, et un **isolement social**, illustrant la **complexité des parcours** et la nécessité d’une **coordination renforcée**.
 
 ### 5. Psychiatrie et addictologie : Entre mariage impensé et divorce impensable
 
-**Pr Georges Brousse et Dr Françoise Albertini** ont abordé les **défis de la prise en charge des pathologies duelles** :
+**Georges Brousse et Françoise Albertini** ont abordé les **défis de la prise en charge des pathologies duelles** :
 - **Difficultés diagnostiques** : L’addiction peut masquer ou aggraver les troubles psychiatriques (psychose, dépression, troubles de la personnalité).
 - **Errances thérapeutiques** : Nécessité d’une **approche synchronique** (présent) et **diachronique** (historique du patient).
 - **Coordination des acteurs** : Importance des **réseaux de soins** (sanitaire, médico-social, social) et des **case managers** pour éviter les ruptures de parcours.
@@ -68,17 +68,26 @@ La 12ème Journée Nationale du COPAAH a mis en lumière les **enjeux de la coor
 ## Messages clés
 
 - Les **troubles cognitifs liés à l’alcool (TCLA)** et les **pathologies duelles** nécessitent une **prise en charge spécialisée et coordonnée**, combinant **évaluation neuropsychologique**, **remédiation cognitive**, et **accompagnement social**.
-- Les **HDJA** jouent un rôle clé dans les **parcours de soins**, en offrant des **programmes thérapeutiques adaptés** (sevrage, consolidation, réduction des risques).
+- Les **HDJ-A** jouent un rôle clé dans les **parcours de soins**, en offrant des **programmes thérapeutiques adaptés** (sevrage, consolidation, réduction des risques).
 - La **coordination entre les acteurs** (sanitaires, médico-sociaux, sociaux) est essentielle pour éviter les **ruptures de parcours** et améliorer la **qualité des soins**.
-- Les **réformes récentes** (SMRA, HDJ-A) visent à **harmoniser l’offre de soins** et à **renforcer l’articulation entre les différents niveaux de prise en charge**.
+- Les **réformes récentes** (SMR-A, HDJ-A et DAC) visent à **harmoniser l’offre de soins** et à **renforcer l’articulation entre les différents niveaux de prise en charge**.
 
 ---
 
 ## Perspectives
+
 - **Développement des outils d’évaluation** pour mieux identifier et prendre en charge les cas complexes.
 - **Renforcement des liens entre les secteurs** (sanitaire, médico-social, social) pour une **prise en charge globale et continue**.
 - **Reconnaissance des activités d’expertise** dans l’évaluation des **TC sévères**
 - **Formation des professionnels** à la gestion des cas complexes et à l’utilisation des **dispositifs de coordination** (DAC, RCP, case managers).
+
+---
+
+## Pour aller plus loin
+
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
 
 ---
 
@@ -89,4 +98,4 @@ La 12ème Journée Nationale du COPAAH 2023 a souligné l’importance d’une *
 ---
 
 ##  Question ouverte
-Comment les professionnels de santé et les institutions peuvent-ils renforcer leur collaboration pour mieux répondre aux besoins des patients présentant des situations cliniques complexes en addictologie ?
+*Comment les professionnels de santé et les institutions peuvent-ils renforcer leur collaboration pour mieux répondre aux besoins des patients présentant des situations cliniques complexes en addictologie ?*

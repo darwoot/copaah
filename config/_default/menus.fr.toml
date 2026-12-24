@@ -50,17 +50,17 @@
   weight = 5
 
 [[main]]
-  name = "Journées du COPAAH"
+  name = "Instances"
   parent = "Activités"
-  # pageRef = "activites/#journees-du-copaah"
-  url = "/activites/#journées-du-copaah"
+  # pageRef = "activites/#instances"
+  url = "/activites/#instances"
   weight = 6
 
 [[main]]
-  name = "Ateliers"
+  name = "Évènements"
   parent = "Activités"
-  # pageRef = "activites/#ateliers"
-  url = "/activites/#ateliers"
+  # pageRef = "activites/#évènements"
+  url = "/activites/#évènements"
   weight = 7
 
 [[main]]

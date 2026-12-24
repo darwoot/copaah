@@ -1,7 +1,7 @@
 ---
 title: "Ressources du COPAAH"
 description: "Ensemble des ressources documentaires et partenaires du COPAAH"
-layout: "simple"
+# layout: "simple"
 
 cascade:
   showDate: false
@@ -52,6 +52,12 @@ partenaires:
     avatar: "img/resized/logo_resalcog_rsz.png"
     type: "Réseau de soin TCLA"
 
+  - name: "ADDICTIONS FRANCE"
+    designation: "Association Addictions France"
+    url: https://addictions-france.org
+    avatar: "img/resized/logo_addictionsfrance.png"
+    type: "Prévention et soin"
+
   - name: "CIRCEA"
     designation: "CIRCEA"
     url: https://circea-addictions.fr
@@ -63,6 +69,12 @@ partenaires:
     url: https://inserm.fr
     avatar: "img/resized/logo_inserm_rsz.png"
     type: "Recherche Formation Prévention"
+
+  - name: "NACRE ADDICTION"
+    designation: "Association NACRE Addiction Normandie"
+    url: https://www.helloasso.com/associations/nacre-addiction
+    avatar: "img/resized/logo_nacre_addiction.png"
+    type: "Recherche et soin"
 
   - name: "GRAND-EST ADDICTIONS"
     designation: "Grand-Est Addictions"
@@ -100,6 +112,13 @@ partenaires:
     avatar: "img/resized/logo_arcasud_rsz.png"
     type: "Coordination régionale"
 
+  - name: "SRAE Pays de la Loire"
+    designation: "Structure régionale d'appui et d'expertise"
+    url: https://srae-addicto-pdl.fr
+    avatar: "img/resized/logo_srae_addicto.png"
+    type: "Coordination régionale"
+
+
   - name: "ARS"
     designation: "Agence Régionale de Santé"
     url: https://www.ars.sante.fr
@@ -109,44 +128,45 @@ partenaires:
 ---
 
 {{< lead >}}
-Victa caducifer, malo vulnere contra dicere aurato, ludit regale, voca! Retorsit colit est profanae esse virescere furit nec; iaculi matertera et visa est, viribus. Divesque creatis, tecta novat collumque vulnus est, parvas. **Faces illo pepulere** tempus adest. Tendit flamma, ab opes virum sustinet, sidus sequendo urbis.
+Texte d'introduction: Victa caducifer, malo vulnere contra dicere aurato, ludit regale, voca! Retorsit colit est profanae esse virescere furit nec; iaculi matertera et visa est, viribus. Divesque creatis, tecta novat collumque vulnus est, parvas. **Faces illo pepulere** tempus adest. Tendit flamma, ab opes virum sustinet, sidus sequendo urbis.
 {{< /lead >}}
 
 
-## Documentation produite par le COPAAH
+## **Documentation produite par le COPAAH**
 
-Victa caducifer, malo vulnere contra dicere aurato, ludit regale, voca! Retorsit colit est profanae esse virescere furit nec; iaculi matertera et visa est, viribus. Divesque creatis, tecta novat collumque vulnus est, parvas. **Faces illo pepulere** tempus adest. Tendit flamma, ab opes virum sustinet, sidus sequendo urbis.
+L'ensemble de la documentation produite par le COPAAH est mis à disposition des adhérents et participants de l'association, et certains documents sont en accès libre. Les ressources sont organisées en fonction des activités au sein desquelles elles ont été publiées. VOus pourrez retrouver sur cet espace documentaire:
 
-—> A construire entièrement par le COPAAH <br>
-—> Organisation du contenu (sur site et sur le cloud partagé) <br>
-—> Quelles ressources sont mises à dispo à fournir <br>
-
-* Rétrospectives des Journées Nationales et Régionales année par année avec programme, support de présentation et/ou webinaires
-* Ateliers webinaires
-* Livrables des groupes de travail (chronologiquement)
-* TUAL et troubles cognitifs 2014
-* Guide pratique HDJ-A 2024 
-* autres à retrouver
+  - les rétrospectives des Journées Nationales et Régionales année par année avec le programme et les supports de présentation correspondants.
+  - le contenu des ateliers / wébinaires du COPAAH
+  - les livrables des groupes de travail (chronologiquement)
+  - d'autres documents produits par l'association comme:
+    * TUAL et troubles cognitifs 2014
+    * Guide pratique HDJ-A 2024 
 
 ### Exemple: Guide pratique HDJ-A 2024
 {{< article link="/docs/guidehospitalisationdejour/" showSummary=true compactSummary=true >}}
 
-### Exemple: Journées Nationales et Régionales du COPAAH 
+### Rétrospectives des Journées Nationales et Régionales du COPAAH 
 <br>
 
-#### Nationales
+#### **Journées Nationales**
 <br>
 {{< listbytag cardView=true limit=10 tag="nationales" >}}
 <br>
 
-#### Régionales
+#### **Journées Régionales**
 <br>
 {{< listbytag cardView=true limit=10 tag="régionales" >}}
 <br>
 
-## Ressources partenaires
+### Rétrospectives des ateliers-wébinaires et des groupes de travail
 
-Victa caducifer, malo vulnere contra dicere aurato, ludit regale, voca! Retorsit colit est profanae esse virescere furit nec; iaculi matertera et visa est, viribus. Divesque creatis, tecta novat collumque vulnus est, parvas. **Faces illo pepulere** tempus adest. Tendit flamma, ab opes virum sustinet, sidus sequendo urbis.
+{{< listbytag cardView=true limit=10 tag="groupes de travail" >}}
+<br>
+{{< listbytag cardView=true limit=10 tag="ateliers" >}}
+<br>
+
+## **Ressources partenaires**
 
 {{< partenaires >}}
 

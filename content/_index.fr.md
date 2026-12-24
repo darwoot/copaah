@@ -38,17 +38,22 @@ npx blowfish-tools
 
 <div class="landingpage_content">
   
-  ## Actualités
+  <br>
+  
+  ## **Actualités**
 
   {{< alert icon="circle-info" cardColor="#dbeaff" iconColor="#32b1ff" textColor="#000000" >}}
-  La prochaine **Journée Nationale/Régionale du COPAAH** aura lieu le XX/XX/XX à à XXXXXXX. Le thème central sera XXXXXXX. Les inscriptions seront ouvertes et accessibles prochainement [ici](https://www.helloasso.com/associations/college-professionnel-des-acteurs-de-l-addictologie-hospitaliere/evenements/)
+  La prochaine **Journée Nationale de travail** réservée aux adhérents du COPAAH aura lieu le **27 Novembre 2026** à Paris. Le thème central sera **Quand la cocaïne bouscule l'addictologie**. Les inscriptions seront ouvertes et accessibles prochainement [ici](https://www.helloasso.com/associations/college-professionnel-des-acteurs-de-l-addictologie-hospitaliere/evenements/journee-nationale-de-la-copaah-27-novembre-2026)
   {{< /alert >}}
 
   <br>
 
-  <iframe id="haWidgetButton" allowtransparency="true" src="https://www.helloasso.com/associations/college-professionnel-des-acteurs-de-l-addictologie-hospitaliere/evenements/journees-nationales-copaah-2026/widget-bouton" style="width: 100%; height: 70px; border: none;">
-  </iframe>
+  <!-- 
+  <iframe id="haWidgetButton" allowtransparency="true" src="https://www.helloasso.com/associations/college-professionnel-des-acteurs-de-l-addictologie-hospitaliere/evenements/journees-nationales-copaah-2026/widget-bouton" style="width: 100%; border: none;">
+  </iframe> 
+  -->
 
+  <iframe id="haWidgetButton" allowtransparency="true" src="https://www.helloasso.com/associations/college-professionnel-des-acteurs-de-l-addictologie-hospitaliere/evenements/journee-nationale-de-la-copaah-27-novembre-2026/widget-bouton" style="width: 100%; height: 70px; border: none;"></iframe>
 
 </div>
 

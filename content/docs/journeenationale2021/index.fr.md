@@ -4,10 +4,11 @@ weight: 5
 draft: false
 editURL: "https://github.com/darwoot/copaah_hugo/edit/main/content/docs/journeenationale2021/index.fr.md"
 editAppendPath: false
-description: "Découvrez le programme et la rétrospective de la Journée du COPAAH 2021"
+description: "Découvrez le programme et la rétrospective de la Journée Nationale du COPAAH 2021"
 tags: ["journées","nationales"]
 #series: ["Documentation"]
 #series_order: 12
+ressourcefolderurl: "https://drive.google.com/drive/folders/16E11mxjhr0JjANYu9jUP6Zd4-_yPME_X"
 ---
 
 # 10ème Journée Nationale du COPAAH 2021 : Transversalité et parcours de soins addictologiques hospitaliers
@@ -16,14 +17,18 @@ tags: ["journées","nationales"]
 - Vendredi 19 novembre 2021
 
 {{< lead >}}
-**La transversalité et les parcours de soins en addictologie hospitalière**, avec un accent sur l’articulation entre les différents acteurs, la prise en charge des comorbidités psychiatriques, et l’évolution des structures comme les ELSA (Équipes de Liaison et de Soins en Addictologie).
+**La transversalité et les parcours de soins en addictologie hospitalière** ont mis l’accent sur l’articulation entre les différents acteurs, la prise en charge des comorbidités psychiatriques, et l’évolution des structures comme les ELSA (Équipes de Liaison et de Soins en Addictologie).
 {{< /lead >}}
 
 ## Points forts des interventions
 
+*Après un hommage du Pr Amine Benyamina au regretté professeur Michel Reynaud salué par toute l'assemblée, la journée a été dense et très interactive. De nombreux thèmes de réflexion ont été soulevés pour enrichir les travaux de l’année 2022 qui seront animés par une équipe d’administrateurs renouvelée.* 
+
+*Nous adressons un remerciement particulier au Dr Alice Descheneau, cheffe du service d'addictologie et à l'équipe de la Formation Continue du CH Paul-Guiraud pour leur accueil ainsi qu’au laboratoire Ethypharm pour sa présence à cette journée.*
+
 ### 1. Actualités et réformes en addictologie
 
-**Dr Muriel Mons (DGOS)** a présenté l’état des lieux de l’activité des SSR (Soins de Suite et de Réadaptation) en 2020, marqué par une **baisse d’activité liée à la crise sanitaire**, notamment en hospitalisation partielle (-32,7%).
+**Muriel Mons (DGOS)** a présenté l’état des lieux de l’activité des SSR (Soins de Suite et de Réadaptation) en 2020, marqué par une **baisse d’activité liée à la crise sanitaire**, notamment en hospitalisation partielle (-32,7%).
 
 La réforme des autorisations en SSR vise à :
   - **Garantir l’accès aux soins** et la continuité des prises en charge.
@@ -34,7 +39,7 @@ Une attention particulière est portée sur les **activités d’expertise**, no
 
 ### 2. Rôle clé des ELSA
 
-**Dr Romain Sicot (ELSA France)** a souligné l’importance des ELSA, créées en 2001, dans :
+**Romain Sicot (ELSA France)** a souligné l’importance des ELSA, créées en 2001, dans :
   - Le **repérage précoce** des addictions.
   - L’**éducation à la santé**.
   - La **coordination** entre les acteurs hospitaliers et extrahospitaliers.
@@ -44,14 +49,25 @@ Les ELSA interviennent dans :
   - La **formation** des équipes soignantes.
   - La **prise en charge intégrative** des patients.
   - La **réduction des risques et des dommages**.
-
+  
 Leur rôle a été renforcé par le **Ségur de la santé**, avec une enveloppe de **10 millions d’euros** pour développer ces équipes.
+
+**Françoise Albertini (COPAAH)** a précisé l’identité de l’ELSA, sa cible, ses piliers d’action et les difficultés du terrain
+  - son identité: une équipe pluridisciplinaire au carrefour de la psychiatrie et du somatique, guidée par l'éthique de la sollicitude (_le care_) pour recréer du lien.
+  - sa cible: des patients en situation de « déliaison » (rupture sociale, déni), souvent non-demandeurs, hospitalisés pour un autre motif.
+  - les piliers de son action:
+    1. soins indirects: former, protocoliser et déstigmatiser l'addictologie auprès des autres services (urgences, maternité, etc.).
+    2. aller-vers: profiter de la présence du patient à l'hôpital pour évaluer et amorcer une prise en charge précoce.
+    3. liaison/orientation: assurer la fluidité et le partage d'informations entre l'amont et l'aval (médecine de ville, CSAPA...).
+  - son constat de terrain : une complexification croissante des situations (poly-consommations, opiacés, comorbidités psy et grande précarité) face à des limites de moyens et de places en aval.
+
+Sachant que la philosophie de l’ELSA comme de toute  organisation de soins est celle d’un _No Wrong Door_ : une porte d'entrée bienveillante et inconditionnelle vers un parcours de soins coordonné.
 
 ### 3. Cas cliniques et transversalité
 
-**Pr Laurence Lalanne et Pr Gilles Bertschy** ont présenté un cas de **double diagnostic** (dépression et trouble bipolaire masqué par une addiction à l’alcool), illustrant la complexité des prises en charge en addictologie et psychiatrie.
+**Laurence Lalanne et Gilles Bertschy** ont présenté un cas de **double diagnostic** (dépression et trouble bipolaire masqué par une addiction à l’alcool), illustrant la complexité des prises en charge en addictologie et psychiatrie.
 
-**Dr Jacques Yguel et Dr Franck Qestel** ont abordé la prise en charge des patients souffrant de **troubles cognitifs sévères** (syndrome de Korsakoff), mettant en lumière l’importance d’une approche pluridisciplinaire et d’une **réhabilitation psychosociale**.
+**Jacques Yguel et Franck Questel** ont abordé la prise en charge des patients souffrant de **troubles cognitifs sévères** (syndrome de Korsakoff), mettant en lumière l’importance d’une approche pluridisciplinaire et d’une **réhabilitation psychosociale**.
 
 ### 4. Articulation des parcours de soins
 
@@ -79,11 +95,10 @@ Leur rôle a été renforcé par le **Ségur de la santé**, avec une enveloppe 
 
 ## Pour aller plus loin
 
-Explorer les **guides pratiques** publiés par ELSA France et la Fédération Addiction.
-
-{{< badge >}} 
-  --> Lien vers la page ressources des journées (puis directement lien vers GoogleDrive) 
-{{< /badge >}}
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Explorer les **guides pratiques** publiés par ELSA France et la Fédération Addiction.<br>
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
 
 ---
 
@@ -95,4 +110,4 @@ Cette journée a mis en lumière l’importance d’une **approche intégrée** 
 
 ## Question ouverte
 
-Comment les acteurs de terrain pourraient-ils renforcer davantage la coordination entre les différents niveaux de soins pour une prise en charge optimale des patients souffrant d’addictions ?
+*Comment les acteurs de terrain pourraient-ils renforcer davantage la coordination entre les différents niveaux de soins pour une prise en charge optimale des patients souffrant d’addictions ?*
