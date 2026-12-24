@@ -309,7 +309,7 @@ Le COPAAH, **Co**llège **P**rofessionnel des **A**cteurs de l'**A**ddictologie 
 
 ---
 
-## Missions
+## **Missions**
 
 Les missions du COPAAH sont les suivantes:
 
@@ -328,7 +328,7 @@ La richesse de l'association est liée à la **collaboration étroite de ses adh
 
 ---
 
-## Histoire
+## **Histoire**
 
 Le **COPAAH** est né d’une réflexion du **Pr. François Paille**, qui en sera le président de 2007 à 2019, établissant le constat selon lequel depuis plusieurs années, différents groupes de travail se sont constitués, notamment sous l’égide de la Société Française d’Alcoologie **pour réfléchir à des préoccupations autour de la filière de soins en alcoologie et addictologie**, notamment au sein des établissements de santé, et de leur financement. Ces discussions ont fait apparaître un certain nombre de problèmes spécifiquement hospitaliers qui ont commencé à être traités, comme par exemple la création d’un GHS spécifique pour les soins complexes ou le combat difficile pour la reconnaissance d’une spécificité addictologique des SSR devenus aujourd’hui SMR.
 
@@ -362,7 +362,7 @@ Secrétaire du COPAAH
 
 ---
 
-## Gouvernance
+## **Gouvernance**
 
 ### Conseil d'administration
 
@@ -433,7 +433,7 @@ Sophie Velastegui<br>
 
 ---
 
-## Représentation régionale
+## **Représentation régionale**
 
 Dès Juin 2008, le COPAAH, conçu comme un groupe de praticiens hospitaliers, individuellement engagés, souhaitant pouvoir intervenir auprès des tutelles et participer aux processus visant à définir l’offre de soins en addictologie hospitalière, a souligné l’importance de la mise en place de correspondants régionaux avec **un double objectif** :
 

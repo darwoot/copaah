@@ -29,17 +29,25 @@ ul ul {
 
 footer nav
 {
-  background: #ffd9aa;
+  background: #ffce8a;
   margin-bottom: 10px;
   border-radius: 10px;
-  padding: 15px 10px 15px 10px;
+  padding: 5px;
+  padding-left: 10px;
+  font-size: 0.9em;
+  font-weight: 300;
+  color: #111111;
 }
 
 footer #copyrightAndtheme
 {
   background: #a5d6ff;
   border-radius: 10px;
-  padding: 5px 5px 5px 5px;
+  padding: 5px;
+  padding-left: 10px;
+  font-size: 0.9em;
+  font-weight: 400;
+  color: #111111;
 }
 
 #wcb {
