@@ -12,7 +12,7 @@ description: "COPAAH - Collège Professionnel des Acteurs de l'Addictologie Hosp
   </span>
 </div>
 
-{{< button href="/apropos/" >}}
+{{< button href="apropos" >}}
 En savoir plus sur le COPAAH
 {{< /button >}}
 
