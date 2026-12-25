@@ -1311,26 +1311,27 @@
 </section>
 
 <script>
-  document.addEventListener('DOMContentLoaded', function () {
-    const form = document.getElementById('contact-form');
-    form.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      const data = new FormData(form);
-      try {
-        const response = await fetch(form.action, {
-          method: 'POST',
-          body: data,
-          headers: { 'Accept': 'application/json' }
-        });
-        if (response.ok) {
-          form.hidden = true;
-          document.getElementById('form-success').hidden = false;
-        }
-      } catch (e) {
-        alert("Une erreur est survenue, merci de réessayer.");
+document.addEventListener("DOMContentLoaded", function () {
+  const e = document.querySelector('form[name="contact"]');
+  if (!e) return;
+  e.addEventListener("submit", async function (t) {
+    t.preventDefault();
+    const n = new FormData(e);
+    try {
+      const r = await fetch(e.action, {
+        method: "POST",
+        body: n,
+        headers: { "Accept": "application/json" }
+      });
+      if (r.ok) {
+        e.hidden = true;
+        document.getElementById("form-success").hidden = false;
       }
-    });
+    } catch {
+      alert("Une erreur est survenue, merci de réessayer.");
+    }
   });
+});
 </script>
 <hr>
 
