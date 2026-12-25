@@ -25,6 +25,15 @@ ul ul {
   list-style-type: square;
 }
 
+/* FORMSUCCESS MESSAGE (contact form) */
+
+.formsuccesstext {
+  color: green;
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: italic;
+}
+
 /* FOOTER NAV */
 
 footer nav
