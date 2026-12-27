@@ -8,7 +8,7 @@ description: "Découvrez le programme et la rétrospective de la Journée du COP
 tags: ["journées","nationales"]
 #series: ["Documentation"]
 #series_order: 9
-ressourcefolderurl: "https://drive.google.com/drive/folders/1WmZV-EWevI2OiGJtz7cjomfocE9Nym9T"
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_nationales/COPAAH_JN_2024/"
 ---
 
 # 13ème Journée Nationale du COPAAH 2024 : Construire des parcours de soins addictologiques adaptés – Focus sur les troubles cognitifs liés aux substances

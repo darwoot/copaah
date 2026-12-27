@@ -8,6 +8,7 @@ description: "Découvrez le programme et la rétrospective de la Journée du COP
 tags: ["journées","nationales"]
 #series: ["Documentation"]
 #series_order: 8
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_nationales/COPAAH_JN_2025/"
 ---
 
 # 14ème Journée Nationale du COPAAH 2025 : Urgence et crise en addictologie – Entre rupture et entrée dans le parcours de soins
@@ -730,3 +731,13 @@ La résolution de la crise passe autant par le soin médical (traitement, sevrag
 - **Ressources Humaines :** Des équipes sous tension médicale (ex: seulement 0,2 ETP de psychiatre à Dijon)**.**
 
 - **Territoire :** Une efficacité prouvée en hyper-centre urbain (Paris, Dijon Métropole) mais une vraie difficulté à couvrir les zones rurales ou périphériques.
+
+---
+
+## Pour aller plus loin
+
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
+
+---

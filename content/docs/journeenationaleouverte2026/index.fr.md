@@ -5,9 +5,10 @@ draft: false
 editURL: "https://github.com/darwoot/copaah_hugo/edit/main/content/docs/journeenationaleouverte2026/index.fr.md"
 editAppendPath: false
 description: "Découvrez le programme et la rétrospective de la Journée Nationale Ouverte du COPAAH 2026"
-tags: ["nouveau"]
+tags: ["journées","nationales","nouveau"]
 #series: ["Documentation"]
 #series_order: 7
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_nationales/COPAAH_JN_2026_ouverte_HDJA/"
 ---
 
 # 1ère Journée Nationale Ouverte du COPAAH 2026 : Les hôpitaux de jour en addictologie - Etat des lieux, place dans le parcours de soins, perspectives
@@ -811,9 +812,20 @@ Les différents partages d'expériences tracent les contours de l'HDJ-A de demai
 3.  Le décloisonnement et le partenariat d'aval : Le renforcement indispensable des liens avec le secteur médico-social, les structures d'hébergement (CHRS, EHPAD pour les TCLA sévères) et le soutien par les pairs pour pérenniser le rétablissement après la sortie de l'HDJ-A.
     
 
+---
+
+## Pour aller plus loin
+
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
+
+---
+
+
   
 
-# Conclusion Générale : L'HDJ-A en 2026, un modèle d'agilité thérapeutique
+## **Conclusion Générale : L'HDJ-A en 2026, un modèle d'agilité thérapeutique**
 
 L'Hôpital de Jour en Addictologie (HDJ-A) s'affirme comme une structure de recours moderne et indispensable. Ce n'est pas simplement un lieu de dispensation de soins ambulatoires, c'est un laboratoire d'innovations cliniques, technologiques et humaines qui redéfinit la trajectoire du patient : de la suppression des symptômes vers un rétablissement global, autonome et citoyen.
 

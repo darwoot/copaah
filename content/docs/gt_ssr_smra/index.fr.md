@@ -8,7 +8,7 @@ description: "Découvrez les groupes de travail du COPAAH"
 tags: ["groupes de travail"]
 #series: ["Documentation"]
 #series_order: 12
-ressourcefolderurl: "https://drive.google.com/drive/folders/1TkctVH1TsYNUfQdHfUbBd5kxrFKlaZ4b?usp=drive_link"
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/groupes_de_travail/COPAAH_GT_SSRA_documents/"
 ---
 
 ---

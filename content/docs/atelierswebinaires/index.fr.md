@@ -8,6 +8,7 @@ description: "Découvrez les ateliers-wébinaires du COPAAH"
 tags: ["ateliers","wébinaires"]
 #series: ["Documentation"]
 #series_order: 12
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/webinaires/"
 ---
 
 ---
@@ -21,7 +22,7 @@ Les ateliers du COPAAH sous forme de webinaires sont ouverts aux adhérents sur 
 <br>
 
 {{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
-Accéder à la documentation complète des [ateliers du COPAAH](https://drive.google.com/drive/folders/1Az8OwhCGEqClK4xoqxW5Y1zYuGhMge9v). Celle-ci est réservée aux adhérents ainsi qu'aux participants sur demande : programme, supports de présentation etc.
+Accéder à la documentation complète des [ateliers du COPAAH](https://docs.copaah.fr/files/adherents/communs/webinaires/). Celle-ci est réservée aux adhérents ainsi qu'aux participants sur demande : programme, supports de présentation etc.
 {{< /alert >}}
 
 <br>
@@ -106,5 +107,13 @@ Constitué en 2011, le groupe de travail HDJ-A du COPAAH n’a cessé de se pron
 - Conclusion et ouverture sur des journées régionales HDJ-A
 
 <br>
+
+---
+
+## Pour aller plus loin
+
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de ces ateliers et wébinaires (accès réservé aux adhérents et aux participants (sur demande))
+{{< /alert >}}
 
 ---

@@ -233,7 +233,7 @@ representation1:
   - region: "Provence-Alpes-Côte d'Azur"
     logoregion: "logo-provence-alpes-cote-d-azur.png"
     representant1:
-     nom: "Dr. BAZIN Mickaël"
+     nom: "Dr. BAZIN Michaël"
      ville: "Allauch"
     representant2: 
      nom: "Dr. ALBERTINI Françoise"
@@ -346,7 +346,7 @@ Le titre de cette nouvelle association est choisi, COPAAH « **CO**llège **P**r
 
 
 {{< alert icon="circle-info" cardColor="#dbeaff" iconColor="#ffffff" textColor="#000000" >}}
-Quelle que soit leur association préexistante et leur établissement d’affectation, la représentation retenue est celle de personnes physiques volontaires. Les statuts sont élaborés, signés le 10 septembre 2007 et déposés en préfecture. Le COPAAH, association loi de 1901 naît sous cette forme le 05 Octobre 2007. Les statuts paraissent au JO le 3 novembre. Ils ont été modifiés et adoptés en AGE du 15 octobre 2021 sous la présidence du Dr. Vanghélis ANASTASSIOU.<br><br>[Accéder aux statuts](https://drive.google.com/drive/folders/12m2BQ3lEvQPm5th5D17fu2zrTl_r2H_g)
+Quelle que soit leur association préexistante et leur établissement d’affectation, la représentation retenue est celle de personnes physiques volontaires. Les statuts sont élaborés, signés le 10 septembre 2007 et déposés en préfecture. Le COPAAH, association loi de 1901 naît sous cette forme le 05 Octobre 2007. Les statuts paraissent au JO le 3 novembre. Ils ont été modifiés et adoptés en AGE du 15 octobre 2021 sous la présidence du Dr. Vanghélis ANASTASSIOU.<br><br>[Accéder aux statuts](https://docs.copaah.fr/public/COPAAH_AGE_Statuts_Modifies_2021.pdf)
 {{< /alert >}}
 
 <!-- 

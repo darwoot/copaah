@@ -5,9 +5,10 @@ draft: false
 editURL: "https://github.com/darwoot/copaah_hugo/edit/main/content/docs/journeeregionale2026_normandie/index.fr.md"
 editAppendPath: false
 description: "Découvrez le programme et la rétrospective de la Journée Régionale (Normandie) du COPAAH 2026"
-tags: ["journées", "régionales"]
+tags: ["journées","régionales","nouveau"]
 #series: ["Documentation"]
 #series_order: 11
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_regionales/"
 ---
 
 # **6ème Journée Régionale du COPAAH (2026) en Normandie** : Croiser les regards et les expériences
@@ -85,3 +86,13 @@ Pour à la fois clore et ouvrir cette journée, Nicolas Cabé, a souligné le fa
 Il a émis le souhait de poursuivre cette dynamique en développant les collaborations entre prévention, soins, recherche, formation, accompagnement et rétablissement, afin de construire les projets régionaux de demain au service des personnes concernées par les addictions et de leurs proches. 
 
 Il a souligné qu’adhérer à NACRE Addiction c'est participer à des groupes de travail et de réflexion, c’est proposer des idées, construire de nouveaux projets et contribuer activement au développement des projets addictologiques en Normandie.
+
+---
+
+## Pour aller plus loin
+
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
+
+---

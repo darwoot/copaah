@@ -43,7 +43,10 @@ npx blowfish-tools
   ## **Actualités**
 
   {{< alert icon="circle-info" cardColor="#dbeaff" iconColor="#32b1ff" textColor="#000000" >}}
-  La prochaine **Journée Nationale de travail** réservée aux adhérents du COPAAH aura lieu le **27 Novembre 2026** à Paris. Le thème central sera **Quand la cocaïne bouscule l'addictologie**. Les inscriptions seront ouvertes et accessibles prochainement [ici](https://www.helloasso.com/associations/college-professionnel-des-acteurs-de-l-addictologie-hospitaliere/evenements/journee-nationale-de-la-copaah-27-novembre-2026)
+  La dernière **Journée Nationale de travail** réservée aux adhérents du COPAAH a eu lieu le **27 Novembre 2026** à Paris. Le thème central était **Quand la cocaïne bouscule l'addictologie**. Sa rétrospective sera bientôt disponible [ici](https://www.helloasso.com/associations/college-professionnel-des-acteurs-de-l-addictologie-hospitaliere/evenements/journee-nationale-de-la-copaah-27-novembre-2026).
+  
+  <!-- [ici](https://www.helloasso.com/associations/college-professionnel-des-acteurs-de-l-addictologie-hospitaliere/evenements/journee-nationale-de-la-copaah-27-novembre-2026) -->
+  
   {{< /alert >}}
 
   <br>

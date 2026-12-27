@@ -8,6 +8,7 @@ description: "Découvrez le programme et la rétrospective de la Journée Régio
 tags: ["journées", "régionales"]
 #series: ["Documentation"]
 #series_order: 11
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_regionales/"
 ---
 
 # **2ème Journée Régionale du COPAAH (2023) en Ile-de-France (IdF)** : La richesse de la pluridisciplinarité en HDJ-A
@@ -41,5 +42,15 @@ Table ronde pluridisciplinaire
 ### 12 ateliers interactifs expérientiels
 
 Ces ateliers ont été proposés par des professionnels pluridisciplinaires, et ont permis d’explorer et de connaître des méthodes thérapeutiques ludiques et innovantes en psychomotricité, en psychoéducation, en exposition virtuelle, en stimulation cognitive, en exploration émotionnelle et  psychocorporelle etc. et en systémie adaptée au groupe de parole de soutien à la famille.
+
+---
+
+## Pour aller plus loin
+
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
+
+---
 
 

@@ -5,9 +5,10 @@ draft: false
 editURL: "https://github.com/darwoot/copaah_hugo/edit/main/content/docs/journeeregionale2025_paca/index.fr.md"
 editAppendPath: false
 description: "Découvrez le programme et la rétrospective de la Journée Régionale (PACA) du COPAAH 2025"
-tags: ["journées", "régionales"]
+tags: ["journées","régionales","nouveau"]
 #series: ["Documentation"]
 #series_order: 11
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_regionales/COPAAH_JR_2025_PACA/"
 ---
 
 # **4ème Journée Régionale du COPAAH (2025) en Provence-Alpes-Côte-d'Azur (PACA)** : Journée plurithématique
@@ -213,5 +214,12 @@ Lorsque la douleur survient chez un patient atteint de troubles cognitifs sévè
 ### Conclusion : La prise en compte de la douleur est de la  Haute Couture Clinique
 À une époque où la médecine technique et la pharmacologie offrent une réponse opératoire immédiate à toute plainte, cette présentation rappelle la nécessité d'une **approche multidimensionnelle**. Le traitement de la douleur doit intégrer l'histoire personnelle, familiale et psychopathologique du patient. La confiance s'établit là où le soignant accepte de faire alliance avec la parole subjective du patient, sans exiger de "preuve" lésionnelle.
 
+---
+
+## Pour aller plus loin
+
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
 
 ---

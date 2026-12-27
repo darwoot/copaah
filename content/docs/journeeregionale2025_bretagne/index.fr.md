@@ -5,9 +5,10 @@ draft: false
 editURL: "https://github.com/darwoot/copaah_hugo/edit/main/content/docs/journeeregionale2025_bretagne/index.fr.md"
 editAppendPath: false
 description: "Découvrez le programme et la rétrospective de la Journée Régionale (Bretagne) du COPAAH 2025"
-tags: ["journées", "régionales"]
+tags: ["journées","régionales","nouveau"]
 #series: ["Documentation"]
 #series_order: 11
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_regionales/COPAAH_JR_2025_Bretagne/"
 ---
 
 # **5ème Journée Régionale du COPAAH (2025) en Bretagne** : TCLA-Troubles cognitifs liés à l’alcool
@@ -117,3 +118,13 @@ Ce document vient parfaitement compléter le cas clinique. Là où le premier do
 
   1. Qu'une prise en charge pluridisciplinaire et séquentielle en réseau fonctionne.
   2. Que la plasticité cérébrale permet une vraie récupération, mais qu'elle demande du temps (les bénéfices majeurs sur la mémoire n'apparaissant **qu'au cours de la deuxième année d'abstinence**).
+
+---
+
+## Pour aller plus loin
+
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
+
+---

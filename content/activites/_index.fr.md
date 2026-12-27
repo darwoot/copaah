@@ -22,7 +22,7 @@ Le COPAAH établit chaque année des rapports d’activités publics présentés
 <br>
 
 {{< alert icon="circle-info" cardColor="#dbeaff" iconColor="#ffffff" textColor="#000000" >}}
-Accéder aux [rapports d'activités du COPAAH](https://drive.google.com/drive/folders/1c6eZzgZiAfB2ro_DPBJhBxfWACc7f4jY) (réservé aux adhérents) 
+Accéder aux [rapports d'activités du COPAAH](https://docs.copaah.fr/files/adherents/communs/rapports_activite/) (réservé aux adhérents) 
 {{< /alert >}}
 
 <br>
@@ -32,14 +32,14 @@ Les comptes rendus des conseils d’administration et des rencontres des représ
 <br>
 
 {{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
-Accéder aux [comptes rendus des CA du COPAAH](https://drive.google.com/drive/folders/1Pc4JWYgNDG4ovNyi-W9gW7VwBgzA8-xw) (réservé aux administrateurs) 
+Accéder aux [comptes rendus des CA du COPAAH](https://docs.copaah.fr/files/administrateurs/comptes_rendus_CA/) (réservé aux administrateurs) 
 {{< /alert >}}
 
 <br>
 <br>
 
 {{< alert icon="circle-info" cardColor="#dbeaff" iconColor="#ffffff" textColor="#000000" >}}
-Accéder aux [comptes rendus des Rencontres des représentants régionaux](https://drive.google.com/drive/folders/1l4sXwcDcpgr-Wr5lr2eEDQCvbQTVUhTi) (réservé aux représentants régionaux)
+Accéder aux [comptes rendus des Rencontres des représentants régionaux](https://docs.copaah.fr/files/adherents/representants_regionaux/compte_rendus_rencontresRR/) (réservé aux représentants régionaux)
 {{< /alert >}}
 
 <br>
@@ -88,7 +88,7 @@ Les rétrospectives des journées sont accessibles au public:
 <br>
 
 {{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
-Accéder à la documentation complète des [Journées Nationales du COPAAH](https://drive.google.com/drive/folders/1Lyi8J8OUhjsMy2HOMgZown4ySDYXfe91). Celle-ci est réservée aux adhérents ainsi qu'aux participants sur demande : programmes, supports de présentation etc.
+Accéder à la documentation complète des [Journées Nationales du COPAAH](https://docs.copaah.fr/files/adherents/communs/journees_nationales/). Celle-ci est réservée aux adhérents ainsi qu'aux participants sur demande : programmes, supports de présentation etc.
 {{< /alert >}}
 
 <br>
@@ -128,7 +128,7 @@ Depuis le COPAAH a organisé ou participé à de nouvelles journées régionales
 <br>
 
 {{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
-Accéder à la documentation complète des [Journées Régionales du COPAAH](https://drive.google.com/drive/folders/1dj62kynaxPNoiqQAVYgMw-JxaetpGF7C). Celle-ci est réservée aux adhérents ainsi qu'aux participants sur demande : programme, supports de présentation etc.
+Accéder à la documentation complète des [Journées Régionales du COPAAH](https://docs.copaah.fr/files/adherents/communs/journees_regionales/). Celle-ci est réservée aux adhérents ainsi qu'aux participants sur demande : programme, supports de présentation etc.
 {{< /alert >}}
 
 <br>
@@ -156,7 +156,7 @@ Les rétrospectives des journées sont accessibles au public:
 <br>
 
 {{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
-Accéder à la documentation complète des [ateliers du COPAAH](https://drive.google.com/drive/folders/1Az8OwhCGEqClK4xoqxW5Y1zYuGhMge9v). Celle-ci est réservée aux adhérents ainsi qu'aux participants sur demande : programme, supports de présentation etc.
+Accéder à la documentation complète des [ateliers du COPAAH](https://docs.copaah.fr/files/adherents/communs/webinaires/). Celle-ci est réservée aux adhérents ainsi qu'aux participants sur demande : programme, supports de présentation etc.
 {{< /alert >}}
 
 <br>
@@ -209,7 +209,7 @@ Présentation des groupes de travail **(pages à compléter)**:
 <br>
 
 {{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
-Accéder aux [travaux](https://drive.google.com/drive/folders/18RcjKVGy6HKcYXftN9JNRutsmP4BkMSl) réalisés dans le cadre des groupes de travail du COPAAH. L'accès aux documents est réservé aux adhérents ainsi qu'aux participants sur demande : programme, supports de présentation etc.
+Accéder aux [travaux](https://docs.copaah.fr/files/adherents/communs/groupes_de_travail/) réalisés dans le cadre des groupes de travail du COPAAH. L'accès aux documents est réservé aux adhérents ainsi qu'aux participants sur demande : programme, supports de présentation etc.
 {{< /alert >}}
 
 <br>

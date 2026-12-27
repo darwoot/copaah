@@ -5,9 +5,10 @@ draft: false
 editURL: "https://github.com/darwoot/copaah_hugo/edit/main/content/docs/journeeregionale2026_normandie/index.fr.md"
 editAppendPath: false
 description: "Découvrez le programme et la rétrospective de la Journée Régionale (AuRA) du COPAAH 2026"
-tags: ["journées", "régionales"]
+tags: ["journées","régionales","nouveau"]
 #series: ["Documentation"]
 #series_order: 11
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_regionales/"
 ---
 
 
@@ -29,3 +30,13 @@ La rétrospective de cette journée est encore en cours de préparation
 
 ### Titre 1
 ### Titre 2
+
+---
+
+## Pour aller plus loin
+
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
+
+---

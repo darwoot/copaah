@@ -8,7 +8,7 @@ description: "Découvrez le programme et la rétrospective de la Journée du COP
 tags: ["journées","nationales"]
 #series: ["Documentation"]
 #series_order: 10
-ressourcefolderurl: "https://drive.google.com/drive/folders/1ZcuhzxqugIotmUCwssAlj16vMKOKxZLv"
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_nationales/COPAAH_JN_2023/"
 ---
 
 # 12ème Journée Nationale du COPAAH 2023 : Parcours de soins addictologiques et offre de soins hospitalière - Gros plan sur les travaux récents du COPAAH

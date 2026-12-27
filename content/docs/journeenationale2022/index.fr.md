@@ -8,7 +8,7 @@ description: "Découvrez le programme et la rétrospective de la Journée du COP
 tags: ["journées","nationales"]
 #series: ["Documentation"]
 #series_order: 11
-ressourcefolderurl: "https://drive.google.com/drive/folders/1KxYM_DzLDCD363OFUqqRIFu7uqPY8_V5"
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_nationales/COPAAH_JN_2022/"
 ---
 
 # 11ème Journée Nationale du COPAAH 2022 : Parcours de soins addictologiques - Cas complexes et coordination des soins

@@ -134,14 +134,23 @@ Texte d'introduction: Victa caducifer, malo vulnere contra dicere aurato, ludit 
 
 ## **Documentation produite par le COPAAH**
 
-L'ensemble de la documentation produite par le COPAAH est mis à disposition des adhérents et participants de l'association, et certains documents sont en accès libre. Les ressources sont organisées en fonction des activités au sein desquelles elles ont été publiées. VOus pourrez retrouver sur cet espace documentaire:
+L'ensemble de la documentation produite par le COPAAH est mis à disposition des adhérents et participants de l'association, et certains documents sont en accès libre. Les ressources sont organisées en fonction des activités au sein desquelles elles ont été publiées:
 
   - les rétrospectives des Journées Nationales et Régionales année par année avec le programme et les supports de présentation correspondants.
   - le contenu des ateliers / wébinaires du COPAAH
   - les livrables des groupes de travail (chronologiquement)
   - d'autres documents produits par l'association comme:
     * TUAL et troubles cognitifs 2014
-    * Guide pratique HDJ-A 2024 
+    * Guide pratique HDJ-A 2024
+
+<br>
+
+{{< alert icon="circle-info" cardColor="#dbeaff" iconColor="#ffffff" textColor="#000000" >}}
+Accéder à la [base documentaire du COPAAH](https://docs.copaah.fr/accueil/). 
+{{< /alert >}}
+
+<br> 
+
 
 ### Exemple: Guide pratique HDJ-A 2024
 {{< article link="/docs/guidehospitalisationdejour/" showSummary=true compactSummary=true >}}

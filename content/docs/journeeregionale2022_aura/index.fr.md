@@ -8,6 +8,7 @@ description: "Découvrez le programme et la rétrospective de la Journée Régio
 tags: ["journées", "régionales"]
 #series: ["Documentation"]
 #series_order: 11
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_regionales/COPAAH_JR_2022_AuRA/"
 ---
 
 # **1ère Journée Régionale du COPAAH (2022) en Auvergne-Rhône-Alpes (AuRA)** : L’Hôpital de Jour en Addictologie, un levier pour des parcours de soins innovants
@@ -362,6 +363,12 @@ L'intégration des pairs-aidants (anciens usagers rétablis et formés) devient 
 ## **En résumé** : 
 L'HDJ-A s'impose comme l'outil le plus souple, moderne et médico-économiquement viable de l'addictologie française. Sa réussite repose sur un équilibre parfait entre la rigueur du codage réglementaire et l'humanité d'une approche centrée sur la personne, co-construite avec elle  et  le rétablissement.
 
+---
 
+## Pour aller plus loin
+
+{{< alert icon="circle-info" cardColor="#ffcc66" iconColor="#ffffff" textColor="#000000" >}}
+Accéder aux [ressources documentaires]({{< pageparam_ressourcefolderurl ressourcefolderurl >}}) de cette journée (accès réservé aux adhérents et aux participants (sur demande)
+{{< /alert >}}
 
 ---

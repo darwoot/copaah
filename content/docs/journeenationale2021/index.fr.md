@@ -8,7 +8,7 @@ description: "Découvrez le programme et la rétrospective de la Journée Nation
 tags: ["journées","nationales"]
 #series: ["Documentation"]
 #series_order: 12
-ressourcefolderurl: "https://drive.google.com/drive/folders/16E11mxjhr0JjANYu9jUP6Zd4-_yPME_X"
+ressourcefolderurl: "https://docs.copaah.fr/files/adherents/communs/journees_nationales/COPAAH_JN_2021/"
 ---
 
 # 10ème Journée Nationale du COPAAH 2021 : Transversalité et parcours de soins addictologiques hospitaliers
