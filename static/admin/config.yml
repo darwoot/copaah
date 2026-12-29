@@ -1,9 +1,10 @@
-# Configuration Sveltia CMS - COPAAH (production)
+# Configuration Sveltia CMS - COPAAH (production, v2)
 # Depot : darwoot/copaah | Site : https://copaah.fr/
 # Documentation : https://github.com/sveltia/sveltia-cms
 #
-# Sans i18n (site monolingue francais) : les fichiers restent content/docs/<slug>/index.fr.md
-# Editeur enrichi avec syntaxe des shortcodes Hugo (charge par index.html)
+# Monolingue francais (pas d'i18n) : fichiers content/docs/<slug>/index.fr.md inchanges.
+# Editeur enrichi + syntaxe des shortcodes Hugo (charge par index.html).
+# Logo et titre de l'application (affiches sur la page de connexion et dans l'en-tete).
 
 backend:
   name: github
@@ -15,7 +16,7 @@ site_url: https://copaah.fr/
 
 app_title: COPAAH - Administration du contenu
 logo:
-  src: /img/COPAAH_logoacronyme.png
+  src: /android-chrome-192x192.png
   show_in_header: true
 
 # Les images televersees via le CMS sont stockees ici
@@ -97,7 +98,7 @@ collections:
           {{< /alert >}}
 
           ---
-        hint: Les shortcodes Hugo (lead, alert, pageparam) sont conserves tels quels. Pour les editer finement, basculez l'editeur en mode texte brut.
+        hint: Les shortcodes Hugo (lead, alert, pageparam) sont conserves tels quels. Pour les inserer, utilisez les boutons de la barre d'outils. Pour les editer finement, basculez l'editeur en mode texte brut.
 
   # ------------------------------------------------------------------
   # PAGES PRINCIPALES DU SITE (edition du contenu uniquement, francais)
