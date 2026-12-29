@@ -13,6 +13,11 @@ backend:
 
 site_url: https://copaah.fr/
 
+app_title: COPAAH - Administration du contenu
+logo:
+  src: /img/COPAAH_logoacronyme.png
+  show_in_header: true
+
 # Les images televersees via le CMS sont stockees ici
 media_folder: static/img
 public_folder: /img/
